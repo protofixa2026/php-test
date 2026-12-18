@@ -1,0 +1,11 @@
+.git
+.gitignore
+.env
+.env.*
+!.env.example
+Dockerfile
+compose.yml
+README-EC2.md
+*.sql
+error_log
+*.log

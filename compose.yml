@@ -1,0 +1,10 @@
+services:
+  web:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8080:80"
+    env_file:
+      - /home/ssm-user/php/.env
+    extra_hosts:
+      - "host.docker.internal:172.18.0.1"
